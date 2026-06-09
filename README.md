@@ -7,7 +7,6 @@ Real-time Bitcoin technical analysis dashboard using Binance API.
 ![Signals](screenshots/dashboard2.png)
 
 ## Features
-
 - EMA 9, 21, 50
 - RSI 14
 - MACD
@@ -19,6 +18,11 @@ Real-time Bitcoin technical analysis dashboard using Binance API.
 - CSV Export
 
 ## Installation
-
 ```bash
 pip install -r requirements.txt
+```
+
+## Run
+```bash
+python test.py
+```
