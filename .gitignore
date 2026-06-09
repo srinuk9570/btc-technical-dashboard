@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+btc_history.csv
+signal_tracker.json
+venv/
+.env
